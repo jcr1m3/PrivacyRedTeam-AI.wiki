@@ -2,7 +2,7 @@
 
 ## Ferramentas Utilizadas
 
-- **OpenAI**
+- **Ollama**
 - **LM Studio**
 - **Python + Jupyter Notebooks**
 - Scripts personalizados para ataques e avaliações.
